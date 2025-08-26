@@ -11,7 +11,7 @@
 ```bash
 
   function sumar(a: number, b: number, c?: number): number {
-    return a + b + (c ?? 0); // si c no se pasa, se suma 0
+    return a + b + (c ?? 0); // si c no se pasa, se suma 0 pirqye es opcional
 }
 ```
 ## b. Una función que devuelve una Promise.
@@ -19,5 +19,4 @@
   const suma = async (a: number, b: number): Promise<number> => {
   return a + b;
 };
-}
 ```
